@@ -2,8 +2,8 @@
 
 <div>
   <a href="https://beacons.ai/diegoNCavalcante">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=DiegoNCavalcante&show_icons=true&theme=dracula&v=2" />
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DiegoNCavalcante&layout=compact&langs_count=16&theme=dracula&v=2" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=DiegoNCavalcante&show_icons=true&theme=dracula&v=3" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DiegoNCavalcante&layout=compact&langs_count=16&theme=dracula&v=3" />
   </a>
 </div>
 
